@@ -1,0 +1,11 @@
+Region_ID,Region_Name,Area,Region_Manager
+REG01,London,South,James Harrison
+REG02,South East England,South,Oliver Thompson
+REG03,South West England,South,Charlotte Williams
+REG04,Midlands,Midlands,William Clarke
+REG05,North East England,North,Thomas Robinson
+REG06,North West England,North,Emily Watson
+REG07,Yorkshire,North,George Taylor
+REG08,Scotland,Devolved Nations,Harry Evans
+REG09,Wales,Devolved Nations,Sophie Davies
+REG10,Northern Ireland,Devolved Nations,Edward Hughes

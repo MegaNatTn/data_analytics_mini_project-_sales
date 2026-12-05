@@ -1,0 +1,42 @@
+Salesperson_ID,First_Name,Last_Name,Job_Title,Region_ID,Team,Hire_Date
+SP001,Isla,Cooper,Account Manager,REG03,Team C,27/06/2015
+SP002,Freya,Wilson,Regional Sales Manager,REG09,Team D,19/11/2015
+SP003,Lucy,King,Senior Sales Executive,REG03,Team A,07/07/2015
+SP004,Freddie,Davies,Account Manager,REG09,Team A,06/04/2019
+SP005,Evie,King,Sales Executive,REG09,Team C,08/05/2017
+SP006,Amelia,Johnson,Senior Sales Executive,REG08,Team B,31/10/2016
+SP007,Sophie,Watson,Regional Sales Manager,REG04,Team B,05/09/2022
+SP008,Emma,Wood,Account Manager,REG02,Team C,02/07/2019
+SP009,Amelia,Robinson,Regional Sales Manager,REG07,Team C,20/05/2017
+SP010,Sophie,Hughes,Sales Executive,REG08,Team B,07/10/2017
+SP011,Daisy,James,Account Manager,REG07,Team D,22/01/2019
+SP012,George,Moore,Senior Sales Executive,REG02,Team A,25/03/2016
+SP012,George,Moore,Senior Sales Executive,REG02,Team A,25/03/2016
+SP013,Noah,James,Senior Sales Executive,REG03,Team D,13/04/2019
+SP014,Alice,White,Regional Sales Manager,REG05,Team A,18/08/2022
+SP015,Thomas,Watson,Account Manager,REG01,Team C,01/04/2016
+SP016,Ella,Johnson,Senior Sales Executive,REG07,Team C,12/08/2020
+SP017,William,Evans,Account Manager,REG06,Team C,02/03/2022
+SP018,George,King,Account Manager,REG06,Team A,19/09/2021
+SP019,Florence,Jones,Sales Executive,REG05,Team C,13/06/2018
+SP020,Oliver,Thompson,Account Manager,REG10,Team A,17/12/2015
+SP021,Amelia,Harrison,Account Manager,REG08,Team B,26/05/2022
+SP021,Amelia,Harrison,Account Manager,REG08,Team B,26/05/2022
+SP022,Freya,Johnson,Sales Executive,REG07,Team D,17/05/2017
+SP023,Freddie,Martin,Regional Sales Manager,REG01,Team C,30/11/2019
+SP024,Isla,Thompson,Sales Executive,REG10,Team C,28/03/2015
+SP025,Ethan,Wood,Sales Executive,REG04,Team A,26/07/2017
+SP025,Ethan,Wood,Sales Executive,REG04,Team A,26/07/2017
+SP026,Oliver,Harris,Sales Executive,REG05,Team B,14/02/2018
+SP027,Grace,Harrison,Sales Executive,REG01,Team D,22/09/2017
+SP028,Ella,Walker,Sales Executive,REG10,Team D,22/12/2018
+SP029,Ella,Hughes,Account Manager,REG08,Team A,21/07/2022
+SP030,Oliver,Martin,Account Manager,REG06,Team A,15/10/2017
+SP031,Charlie,Harrison,Senior Sales Executive,REG06,Team D,21/01/2017
+SP032,Evie,Thompson,Account Manager,REG02,Team A,21/12/2019
+SP033,Oliver,Harrison,Account Manager,REG03,Team A,14/06/2023
+SP034,Noah,Clarke,Senior Sales Executive,REG04,Team B,01/07/2019
+SP035,Noah,Lee,Sales Executive,REG04,Team D,22/12/2017
+SP036,Emily,James,Account Manager,REG05,Team D,26/09/2016
+SP037,Freddie,Robinson,Regional Sales Manager,REG01,Team A,22/05/2023
+SP038,Emma,Taylor,Senior Sales Executive,REG02,Team B,21/08/2015

@@ -1,0 +1,41 @@
+Product_ID,Product_Name,Category,Sub_Category,Brand,Cost_Price,Unit_Price
+PROD001,Nike Air Force 1,Footwear,Trainers,Nike,45,89.99
+PROD002,Nike Pro Compression Tights,Clothing,Bottoms,Nike,18,34.99
+PROD003,Nike Dri-FIT Training Top,Clothing,Tops,NIKE,15,29.99
+PROD004,Nike Heritage Cap,Accessories,Hats,Nike,8,19.99
+PROD005,Adidas Stan Smith Trainers,Footwear,Trainers,Adidas,42,84.99
+PROD006,Adidas Originals Hoodie,Clothing,Tops,Adidas,22,54.99
+PROD007,Adidas Slim Fit Joggers,Clothing,Bottoms,Adidas,16,39.99
+PROD008,Adidas Tiro Training Jacket,Clothing,Outerwear,Adidas,28,64.99
+PROD009,Zara Slim Fit Chinos,Clothing,Bottoms,Zara,14,35.99
+PROD010,Zara Linen Blend Shirt,Clothing,Tops,Zara,12,29.99
+PROD011,Zara Leather Belt,Accessories,Belts,Zara,6,19.99
+PROD012,Zara Chelsea Boots,Footwear,Boots,Zara,38,79.99
+PROD013,H&M Basic Crew Neck Tee,Clothing,Tops,H&M,5,12.99
+PROD014,H&M Skinny Jeans,Clothing,Bottoms,H&M,10,24.99
+PROD015,H&M Canvas Tote Bag,Accessories,Bags,H&M,4,9.99
+PROD016,H&M Wool Blend Coat,Clothing,Outerwear,H&M,35,79.99
+PROD017,Levis 501 Original Jeans,Clothing,Bottoms,Levi's,25,59.99
+PROD018,Levis Trucker Jacket,Clothing,Outerwear,Levi's,32,79.99
+PROD019,Levis Graphic Print Tee,Clothing,Tops,Levi's,10,24.99
+PROD020,Levis Classic Leather Belt,Accessories,Belts,Levi's,8,22.99
+PROD021,Ralph Lauren Polo Shirt,Clothing,Tops,Ralph Lauren,28,69.99
+PROD022,Ralph Lauren Oxford Shirt,Clothing,Tops,Ralph Lauren,30,74.99
+PROD023,Ralph Lauren Chino Trousers,Clothing,Bottoms,Ralph Lauren,26,64.99
+PROD024,Ralph Lauren Canvas Sneakers,Footwear,Trainers,Ralph Lauren,35,79.99
+PROD025,Tommy Hilfiger Classic Tee,Clothing,Tops,Tommy Hilfiger,14,34.99
+PROD026,Tommy Hilfiger Slim Chinos,Clothing,Bottoms,Tommy Hilfiger,18,44.99
+PROD027,Tommy Hilfiger Leather Wallet,Accessories,Wallets,Tommy Hilfiger,12,34.99
+PROD028,Tommy Hilfiger Low Top Trainers,Footwear,Trainers,Tommy Hilfiger,38,84.99
+PROD029,Under Armour HeatGear Top,Clothing,Tops,Under Armour,16,34.99
+PROD030,Under Armour SportStyle Joggers,Clothing,Bottoms,Under Armour,18,44.99
+PROD031,Under Armour Highlight Trainers,Footwear,Trainers,Under Armour,48,99.99
+PROD032,Under Armour Crossbody Bag,Accessories,Bags,Under Armour,14,34.99
+PROD033,Puma Classic Suede Trainers,Footwear,Trainers,Puma,40,79.99
+PROD034,Puma Essential Hoodie,Clothing,Tops,Puma,18,44.99
+PROD035,Puma Training Shorts,Clothing,Bottoms,Puma,10,24.99
+PROD036,Puma Basecat Backpack,Accessories,Bags,Puma,16,39.99
+PROD037,New Balance 574 Trainers,Footwear,Trainers,New Balance,50,99.99
+PROD038,New Balance Athletics Hoodie,Clothing,Tops,New Balance,22,54.99
+PROD039,New Balance Running Shorts,Clothing,Bottoms,New Balance,12,29.99
+PROD040,New Balance Waist Bag,Accessories,Bags,New Balance,10,24.99
