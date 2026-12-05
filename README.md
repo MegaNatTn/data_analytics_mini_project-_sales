@@ -20,3 +20,8 @@ How is the Overall Sales Performance, Product Performance, Customer and Regional
 - **Source:** CSV file (provided dataset)
 - **File:** 4 CSV's for sports sales analysis, 6 CSV's for clothing analysis
 - **Key fields:** Customer_ID, Product Category, Sales Channel, Quantity, Unit Price, Revenue
+
+## Tools Used
+- **Excel:** data cleaning, data transformation, data modeling, Sports Sales Dashboard
+- **Power BI:** data transformation, data modeling, Clothing Sales Dashboard
+- **SQL:** further clothing sales analysis
