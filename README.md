@@ -18,5 +18,5 @@ How is the Overall Sales Performance, Product Performance, Customer and Regional
 ## Data
 
 - **Source:** CSV file (provided dataset)
-- **File:** `customers.csv`,'date_table.csv', 'products.csv', 'regions.csv', 'returns.csv', 'sales.csv', 'salesperson.csv'
+- **File:** 4 CSV's for sports sales analysis, 6 CSV's for clothing analysis
 - **Key fields:** Customer_ID, Product Category, Sales Channel, Quantity, Unit Price, Revenue
