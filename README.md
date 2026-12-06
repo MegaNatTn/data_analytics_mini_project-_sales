@@ -25,3 +25,9 @@ How is the Overall Sales Performance, Product Performance, Customer and Regional
 - **Excel:** data cleaning, data transformation, data modeling, Sports Sales Dashboard
 - **Power BI:** data transformation, data modeling, Clothing Sales Dashboard
 - **SQL:** further clothing sales analysis
+
+## Approach
+1. Cleaned the data: removed duplicates, fixed data types, handled missing values
+2. Queried with Power BI: created a star schema and linked datasets to 'sales.csv'
+3. Built KPIs: total revenue, units sold, average order value
+4. Visualized: dashboards in Excel and Power BI
